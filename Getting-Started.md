@@ -26,7 +26,7 @@ The strips that feed the mix you're editing stand in a warm wash of light, so yo
 
 *Main 1/2 (your speakers) gets the vocal and the guitar; Phones 3/4 also gets the room mic, louder.*
 
-**Which build you have.** The label beside the Audra name in the top bar, such as **v0.1.0 alpha · build 786**, says the version, how far along it is (alpha: it works and changes often) and the build number, which grows with every change. Mention it when you report a problem or share a screenshot. About also shows the exact commit.
+**Which build you have.** The label beside the Audra name in the top bar, such as **v0.1.0 alpha · build 786**, says the version, how far along it is (alpha: it works and changes often) and the build number, which grows with every change. Mention it when you report a problem or share a screenshot. About also shows the exact commit. To report a problem, **Help → About → Copy these details for a bug report** puts the version, your device, kernel, system and driver on the clipboard, ready to paste into the issue form (nothing personal: no user name, computer name or paths).
 
 ## A first headphone mix
 
