@@ -6,7 +6,7 @@
 
 From left to right:
 - **Audra** (the wordmark): opens Help: the "How do I…" guides, your milestones, every key and gesture, and at the foot Audra's version and a link to this wiki. On a window 1440 px wide or more, Audra's version sits beside it; narrower, it steps aside so the tabs stay put.
-- **Quick setup / Mixer / Matrix**: the three views. **Ctrl + Tab** cycles them. The first launch opens Quick setup; after that Audra opens on the view you used last.
+- **Quick setup / Mixer / Matrix**: the three views. On a wide window each says what it's for under its name (*start here*, *a mix per output*, *every route*). **Ctrl + Tab** cycles them. The first launch opens Quick setup; after that Audra opens on the view you used last.
 - **Rec** (a red dot): records the input Quick setup works on (your mic; both sides of a linked pair) to a WAV file in your Music folder, under `Audra`. With Voice on it records the mic as others hear it, through Voice. **Reverb & Echo are in the take too, as you hear them**, each with its own switch: the **In recordings** key at the foot of each effect on the Reverb & Echo page, and the same two switches in Audra settings → App → Recordings (*Reverb in recordings*, *Echo in recordings*; both on to start). The take is then stereo, your voice plus its own reverb and echo at the balance you hear in the mix Quick setup listens on. The key reads **Rec AN1 + FX** with both going in, **+ Reverb** or **+ Echo** with one, and the note says which (the first time, it adds that the effects are now in the file for good: switch one's key off for a take without it). An **In recordings** key shows as an outline while its effect is off or not heard yet, and lights once it would really go in. Only your mic's own effects go in, not another strip's. Switch an **In recordings** key on and, when that adds an effect to the take, the Rec key flares once in amber so you see its new words. The key only says **+ Reverb** when the take will really hold it: not while **Mute FX** silences the mix you listen on, that mix's FX return is off, or your mic sends nothing to the effects (its hover says which). With both switches off, or the effects you include switched off, you get your mic as others hear it (through Voice when it is on). While it records it lights up and shows the time; press again to stop, and a note at the foot of the right-hand column says the file's name and where it is, with an **Open folder** button that opens that folder in your file manager. If the take has dropouts (moments where the sound cut to silence because the computer was too busy), the note says how many: listen before you use it, and close other busy apps before the next take. Such a note stays until you close it. Files are never overwritten (each is named by the date and time, for example `Audra 2026-11-10 17-40-12 AN1.wav`). It stops by itself, saying why, if the unit is unplugged or the disk is nearly full; what was recorded is kept. A WAV file holds at most 4 GB (about four hours of two channels), so a longer take goes on in a second file, `… part 2.wav`, without losing a moment. It needs the unit (it does nothing in the simulation), and inputs other than AN1/AN2 need the unit's Pro Audio profile. The Babyface has no port for a USB drive, so this is how Audra does what RME's DURec does on bigger units.
 - **The notes** (two beamed notes): Audra's own sounds on or off, struck through when off. These are Audra's clicks and chimes, not your monitors.
 - **The padlock**: locks the mix (see [Settings](Settings#lock-the-mix)). While it's locked, the Now Mixing card says **Locked** with a padlock.
@@ -45,14 +45,14 @@ The View page's **mixer rows** switch picks **auto** (the above), **3**, **2** o
 
 When a row is wider than the window it scrolls sideways, and its head shows the **scroll markers**: jump to the first strip, markers **1** and **2** (a click on an empty marker remembers where the row is now, a click on it later goes back there, and a right-click moves it), and jump to the last strip.
 
-The strips that feed the mix you're editing stand in the lamp's light: a warm wash, a lit frame and a soft glow round them, in every theme.
+A row's strips stand side by side on one desk. The strips that feed the mix you're editing stand in the lamp's light: a warm wash, a lit frame and a soft glow round them, in every theme.
 
 ## A strip
 
 ![One strip, close up](images/strip.png)
 
 From top to bottom:
-- **Name** and type (MIC, INST, LINE, PB, OUT). Double-click the name to rename it.
+- **Name**, on its strip of label tape, and its type (MIC, INST, LINE; the playback and output rows say theirs in the row's heading). A state the unit is in, such as **PAD**, **DIM**, **LOOP** or a width, shows beside the name in its own colour on a small dark chip. Double-click the name to rename it.
 - On inputs: **48V** and the **gain** (click the gain for the strip's Settings panel). When you turn the gain on the unit itself, the gain readout lights up for a moment.
 - **Pan** knob. Double-click it to centre.
 - **M** (mute) and **S** (solo, or PFL in Live Mode). On outputs, **M** and **CUE**, and the **LOOP** key.
