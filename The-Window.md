@@ -27,7 +27,7 @@ From left to right:
 From top to bottom:
 1. **Hardware inputs**: AN1, AN2, IN3/4, AS1/2, ADAT.
 2. **Software playback**: what the computer sends to each output pair.
-3. **Hardware outputs**, with the **Control Room** (Main and the Phones) right after the last output. Its heading says what it is: *what you listen on*.
+3. **Hardware outputs**, with the **Control Room** (Main and the Phones) right after the last output. Its heading says what it is: *Control Room · where you listen*, and *listening keys* stands over the column of Dim, Recall, Mono and the rest.
 
 Each row's head names the first and last channel in it. How many rows are open depends on the window's height:
 
@@ -76,7 +76,7 @@ The strip the keyboard is on has a lit tab in the middle of its top edge and a g
 ![The right-hand column: the placard, Main and Phones levels, the Control Room keys, the tools row and the pages](images/counter.png)
 
 From top to bottom:
-- **The placard** (the Now Mixing card): the mix you're editing, who it's for ("Now mixing · your headphones"), what feeds it and whether Reverb & Echo are heard there ("… · with Reverb"; when something's in the way in a mix you listen on, a row says what to do, for example "Reverb not heard · turn up Main 1/2's FX ›", and pressing it does it; point at it for why) (click that "Fed by …" line, with the small map icon before it, for the map of the mix, see [Mixing](Mixing#the-map-where-sound-goes)), and **Only these** / **Show all**. If an open mic plays in your speakers, it says so here, in any view (see [Control Room](Control-Room#open-mic-in-your-speakers)).
+- **The placard** (the Now Mixing card): the mix you're editing, who it's for ("Now mixing · your headphones"), what feeds it and whether Reverb & Echo are heard there ("… · with Reverb"; when something's in the way in a mix you listen on, a row says so, "Reverb not heard here · see how ›", and pressing it opens Reverb & Echo, where the key that fixes it is; nothing on the placard changes the sound in one click; point at it for why) (click that "Fed by …" line, with the small map icon before it, for the map of the mix, see [Mixing](Mixing#the-map-where-sound-goes)), and **Only these** / **Show all**. If an open mic plays in your speakers, it says so here, in any view (see [Control Room](Control-Room#open-mic-in-your-speakers)).
 - **Main** and **Phones** levels, each a fader on its side with its meter under it.
 - **Control Room** keys: Dim, Recall, Speaker B, Mono, Mid/Side, Ext in, Talkback, Cough (hold), Mute FX and Assign… (and Link and Listen once set up); Cue is on each output strip. See [Control Room](Control-Room).
 - **Undo** and **Redo** keys (while a notice's Undo key shows, this Undo's tooltip says what it puts back too), and the **M S F** masters: every mute, every solo, every fader link. See [Mixing](Mixing#the-m-s-and-f-masters).

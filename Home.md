@@ -22,6 +22,7 @@ Audra is independent and not made or endorsed by RME. Its layout follows TotalMi
 - [Mixing](Mixing): faders, pan, mute, solo and PFL, the M, S and F masters, Trim Gains, groups, copy and paste.
 - [Inputs and EQ](Inputs-and-EQ): 48V, gain, Pad, mic presets, the EQ and its presets.
 - [Reverb and Echo](Reverb-and-Echo): the effects, the FX send and return, presets and Mute FX.
+- [Room EQ](Room-EQ): tuning your speakers to your room: EQ bands, a delay and a level per speaker.
 - [Control Room](Control-Room): Main and Phones, Dim, Recall, Talkback, Listenback, External Input, Cue, Speaker B, and the open-mic warning.
 - [Snapshots, Layouts and Reset](Snapshots-Layouts-and-Reset): saving and recalling mixes, workspaces (the whole setup), layouts, hiding channels, and Reset Mix.
 - [Settings](Settings): Audra settings in five pages, themes, the device panel, the lock, meters, motion and sound.

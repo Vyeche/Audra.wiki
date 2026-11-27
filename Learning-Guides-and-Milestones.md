@@ -14,6 +14,10 @@ Nothing here asks anything of you, each thing shows once, and all of it can be s
 When nothing else is showing at the foot of the right-hand column, a line suggests the next guide to try, picked from what you haven't done yet: keeping a snapshot, hearing the reverb, saving a mic preset, then the rest. **Start** begins it; **×** sets it aside until Audra starts again. It follows the Tips switch (Audra settings → Look).
 
 Once your mic passes Quick setup's three checks, and no mic preset holds that setup yet, the line says **Keep this as a mic preset** instead, with a **Save** key: one press saves that input (gain, 48V, PAD and EQ) as "AN1 mic", to load from its Settings panel or at every start (Audra settings → Mixer), and counts the mic guide as done.
+## The helper cat
+
+A grey tabby with its little speaker walks about Audra's window. It rests on the empty stretches (the top bar's middle and the row headings) and goes from one to another by walking off the end, so it never walks over the strips. **Drag** it anywhere: let go near one of those stretches and it sits there; elsewhere it stays a little while, then pops back. **Poke** it: it mews and says a tip you haven't found yet, and next time shows your badges (milestones and tricks found). It blinks, looks around, sings along when your speakers play and purrs when you pick it up; its sounds follow the UI sounds switch and stay quiet while you record or a mic is live. Only a press on its body reaches it: everything around it, and above it, goes to the mixer. With **Animations** off it sits still. Switch it off on the **View** page (cat: off) or in Audra settings → **App** → **The helper cat**.
+
 ## Where the cards appear
 
 The cards stand at the foot of the right-hand column, just above the zoom bar, where Audra's notices appear. They never cover a fader. With the column folded to its rail, they stand at the window's lower left instead.
@@ -133,7 +137,7 @@ Press **?** (or Help → **What's this?**) and every hint shows the moment you p
 
 ## Switching it off
 
-- Audra settings → **App** → **Learning as you go**: **Tips and tricks as you work** (on by default) switches the tip and trick cards off; tricks you use are still counted. **Milestones** (on by default) is its own switch: off, a milestone is still reached and listed in Help, but without its card and notes. **Small wins** (on by default) is its own too: the sparks and the rising note when you find a trick, with or without the cards. **Plain words and the sockets sketch** (on) adds a quiet line such as *your speakers* or *to headphones*, and the sketch of where each strip plugs in; off, the TotalMix names stand alone. **Show the tips again** brings back the tips you've seen.
+- Audra settings → **App** → **Learning as you go**: **Tips and tricks as you work** (on by default) switches the tip and trick cards off; tricks you use are still counted. **The helper cat** (on by default) shows the cat that walks about the window. **Milestones** (on by default) is its own switch: off, a milestone is still reached and listed in Help, but without its card and notes. **Small wins** (on by default) is its own too: the sparks and the rising note when you find a trick, with or without the cards. **Plain words and the sockets sketch** (on) adds a quiet line such as *your speakers* or *to headphones*, and the sketch of where each strip plugs in; off, the TotalMix names stand alone. **Show the tips again** brings back the tips you've seen.
 - Audra settings → **Look** → **Motion and sound**:
   - **Animations: rows open, lit keys glow** also switches off the sparks, the drawn ticks, the flare and the light test.
   - **Celebration sounds** switches off the notes for milestones, guide steps and tricks, while keeping Audra's clicks.
