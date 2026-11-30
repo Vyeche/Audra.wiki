@@ -28,6 +28,7 @@ Audra is independent and not made or endorsed by RME. Its layout follows TotalMi
 - [Settings](Settings): Audra settings in five pages, themes, the device panel, the lock, meters, motion and sound.
 - [Shortcuts and Remote Control](Shortcuts-and-Remote-Control): the keyboard (including Tab through the counter, settings and panels), Key Commands (F4 to F8 and the unit's DIM), MIDI controllers and OSC.
 - [Learning, Guides and Milestones](Learning-Guides-and-Milestones): tricks and tips as you work, "How do I…" guides, and milestones.
+- [Make Your Own Helper](Helper-Figures): swap the cat for a figure you draw; sprites and animation for beginners, and how to share yours.
 - [Troubleshooting](Troubleshooting): no device, settings after a reboot, other apps, one silent side in the headphones, Reverb not heard.
 
 ## Not there yet
