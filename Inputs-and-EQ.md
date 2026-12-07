@@ -114,7 +114,7 @@ The **Preset** menu shows the preset the EQ is set to: one of yours (with its sl
 - **Flat (reset)**: the EQ flat.
 - Your saved presets, with their slot numbers, and 14 factory presets to start from. Loading one leaves the EQ's on/off as it is.
 - **Save over …** a slot you've used, or **Save as new**: saves the current EQ under the name typed in the field at the panel's foot. There are 16 slots.
-- **Import a file…** and **Export to a file…**: a preset as a `.audraeq` file, through the desktop's file dialog.
+- **Import a file…** and **Export to a file…**: a preset as a `.audraeq` file, through the desktop's file dialog. **Import** also opens TotalMix FX's own EQ presets (`.tmeq`): the three bands, the shelves and the low cut's frequency and slope come in as TotalMix saved them, under the file's name. Like any preset, it leaves the EQ's on/off as it is (TotalMix doesn't keep that in the file).
 
 ## Stereo pairs
 

@@ -34,7 +34,7 @@ Beside each fader, from the top:
 - **T**: Trim Gains for this strip (see [Trim Gains](#trim-gains)), lit while it's on. On every input and playback strip.
 - **Ø** (AN1 to AN4): flips the channel's phase.
 - **The wrench**: the strip's Settings panel (stereo pair, gain and 48V, its sends, its mix).
-- **EQ** on inputs and outputs: the EQ panel. The unit has an EQ on every input and output; with the driver from 2026-11-09 on, Audra opens it on AN1 to IN4 and on the Main, Phones and AS 1/2 outputs. Elsewhere there's no EQ key, and the strip's Settings panel says why.
+- **EQ** on inputs and outputs: the EQ panel. The unit has an EQ on every input and output. With the driver from 2026-11-09 on, Audra opens it on AN1 to ADAT 4 and on the outputs up to ADAT 3/4; ADAT 5 to 8 follow once TotalMix has been recorded using them. A stereo pair's EQ goes to both its channels, as in TotalMix. Where there's no EQ key, the strip's Settings panel says why.
 - **D**: the Voice panel (on an output, Loudness).
 
 **EQ** and **D** are solid coral only while that effect is **on**. With the panel open and the effect off, the key is an outline instead, so it never looks on beside a panel that says Off.
