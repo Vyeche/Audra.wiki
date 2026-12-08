@@ -70,7 +70,8 @@ The capsule under the type is the effect's **Preset** menu.
 
 - **Load** one of Audra's own: ten reverbs, the gentlest first (Just a touch, Close vocal, Small studio, Warm wood, Big hall, Bright and long, Tight slap, Outer space, Gated drums, Swell), and six echoes (Slapback, Dark tape, Ping-pong, Dotted eighth at 120, Cross trails, Quarter at 120). **Default** goes back to the effect's own settings. Loading a preset never switches the effect on or off.
 - The capsule names the preset you're on, "Preset: Close vocal", and adds ", changed" once you turn a knob.
-- **Save as new…** opens a name field with a name suggested ("My close vocal"). Type a name and press **Save** (or Enter); a name you've used says **Replace** and replaces that preset. **Esc** gives up. Each effect keeps up to 16 of your own.
+- **Save as new…** opens a name field with a name suggested ("My close vocal"). Type a name and press **Save** (or Enter); a name you've used says **Replace** and replaces that preset.
+- **Open a TotalMix preset…** opens a TotalMix FX Reverb (`.tmrv`) or Echo (`.tmeo`) preset file. It joins your presets under the file's name (with a number if you have one by that name: a file never replaces yours) and loads. The type, times, cuts and width come in as TotalMix saved them; the volume comes in at 0 dB at most, so a file you haven't heard can't jump in loud (turn it up by hand if you like). It leaves the effect on or off as it was. A file Audra can't read (a reverb type it doesn't have, say) changes nothing and says why. **Esc** gives up. Each effect keeps up to 16 of your own.
 - To remove one of yours, load it, then choose **Remove "…"** in the menu, and choose it again to confirm.
 - **Your last settings**: if you load a preset over settings you haven't saved, they wait at the top of the menu under this name, so trying presets never loses your own.
 

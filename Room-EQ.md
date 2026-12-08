@@ -18,6 +18,8 @@ Press the **wrench** on the **Main** output strip. In its Settings panel, press 
 1. **Switch it on:** "Room EQ for Main".
 2. **Send your apps to it.** Pick **"Audra Main 1/2"** as your output in the system's sound settings. Room EQ only tunes what plays to that speaker; Audra never changes your sound settings by itself. The line under the switch says when it's running.
 3. **Pick which speaker to edit:** **Both** (the default), **Left** or **Right**.
+   - **New to EQ? Start from** one of five starting points: **Less boomy bass**, **Speakers near a wall**, **Desk speakers**, **Less harsh** or **Brighter**. Each sets a few gentle bands on the speakers you're editing (it replaces your bands; delay, level and on/off stay). All of them cut, except Brighter's small lift, well under the +6 dB cap. Hover one to read what it does.
+   - **What's playing** is drawn in grey behind the curves while the page is open, so you can see a band lift or dip your music. Nothing playing? The page asks you to play some.
 4. **Pick a band** from the chips. Each chip shows its frequency and, once it's doing something, its gain.
 5. **Shape it:**
    - **Bell, Low shelf or High shelf:** its kind.

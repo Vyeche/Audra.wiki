@@ -7,7 +7,7 @@ On AN1 and AN2:
 - Switching 48V **on** takes two clicks: the first shows **48V?** (an ember outline) and a notice, *Click 48V? again to switch phantom power on for AN1.*; the second within four seconds switches it on. Switching off is one click. Audra settings → Mixer → **48V asks for a second click to switch on** turns this off.
 
 ![48V waiting for its second click on AN2, beside AN1's lit 48V](images/48v-confirm.png)
-- The **gain** next to it shows the preamp gain. Click it to open the strip's Settings panel with the gain knob. When you turn the gain with the unit's own knob, the readout lights up for a moment.
+- The **gain** next to it shows the preamp gain. Click it to open the strip's Settings panel with the gain row ringed, so you see the knob right away (← → then change it a dB at a time). When you turn the gain with the unit's own knob, the readout lights up for a moment.
 
 ## A strip's Settings panel
 

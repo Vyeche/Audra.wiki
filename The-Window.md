@@ -43,7 +43,7 @@ The View page's **mixer rows** switch picks **auto** (the above), **3**, **2** o
 
 ![Two-row mode](images/two-row.png)
 
-When a row is wider than the window it scrolls sideways, and its head shows the **scroll markers**: jump to the first strip, markers **1** and **2** (a click on an empty marker remembers where the row is now, a click on it later goes back there, and a right-click moves it), and jump to the last strip.
+When a row is wider than the window it scrolls sideways, and its head shows the **scroll markers**: jump to the first strip, two **marks** for spots you come back to: an empty one reads **+ Mark** (a click remembers where the row is now), and once set it names the strip it starts at (**→ AS1/2**); a click on it later goes back there, and a right-click moves it, and jump to the last strip.
 
 A row's strips stand side by side on one desk. The strips that feed the mix you're editing stand in the lamp's light: a warm wash, a lit frame and a soft glow round them, in every theme.
 
