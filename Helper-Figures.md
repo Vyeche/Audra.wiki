@@ -9,7 +9,7 @@ Audra's helper walks about the window, hops between headings, naps, points at ti
 ## Try one first (a minute)
 
 1. Open **Audra settings** (F2) → **App** → **Learning as you go**.
-2. Press **Try Bolt the robot**. Bolt walks out in place of the cat.
+2. Press **Try Bolt the robot** or **Try Biscuit the puppy**. Your pick walks out in place of the cat.
 3. **Which helper** switches between the cat and your figures at any time.
 
 ![Audra settings, App page: Which helper, the cat or Bolt, with Add a figure, Open folder and How to make one](images/figure-settings.png)

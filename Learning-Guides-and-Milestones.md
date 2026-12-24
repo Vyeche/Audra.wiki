@@ -20,7 +20,7 @@ A grey tabby with its little speaker walks about Audra's window. It's big enough
 
 Its body shows what's going on: it dozes after 3 minutes with nothing played or touched; while you record or a mic is open its mouth stays shut and its speaker's middle lights (red for Rec, amber for an open mic); it looks worried while the Babyface is unplugged and cheers when it's back; it flinches at a clip light. It glances at a strip whose mute, solo or gain just changed, and nods when you store or load a snapshot. Only a press on its body reaches it: everything around it, and above it, goes to the mixer. With **Animations** off it sits still. Switch it off on the **View** page (cat: off) or in Audra settings → **App** → **The helper cat**.
 
-**Not just a cat:** from Audra 0.1.6 the helper can be a figure you draw (or Bolt the robot, built in): Audra settings → **App** → **Which helper**. See [Make Your Own Helper](Helper-Figures).
+**Not just a cat:** from Audra 0.1.6 the helper can be a figure you draw (or Bolt the robot or Biscuit the puppy, both built in): Audra settings → **App** → **Which helper**. See [Make Your Own Helper](Helper-Figures).
 
 ## Where the cards appear
 

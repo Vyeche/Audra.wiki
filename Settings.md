@@ -43,6 +43,7 @@ Each section has a line saying what it's for.
 
 - **Key commands**: what F4 to F8 and the unit's DIM button do. See [Shortcuts and Remote Control](Shortcuts-and-Remote-Control#key-commands-f4-to-f8-and-the-units-dim).
 - **MIDI**: control from a MIDI controller, learned control by control, and Mackie Control surfaces. See [MIDI controllers](Shortcuts-and-Remote-Control#midi-controllers).
+- **Let Claude drive Audra** (off until you switch it on) lets a Claude session on this computer work Audra for you, to run checks at the unit: press keys, set strips, split and pan, trim a mic's EQ, and start or stop Rec. It can't raise a fader above 0 dB, and it won't switch on an EQ boost unless it's asked to. Only programs you run can reach it, never the network.
 
 ### App
 
@@ -100,6 +101,8 @@ A theme file only needs the colours it changes, starting from a built-in theme:
 The colours are `bg_deep`, `surface`, `surface_hi`, `border`, `control_edge`, `text_primary`, `text_sec`, `accent`, `accent_dim`, `fader`, `on_active`, `signal`, `attention`, `clip`, `mute`, `phantom`, `top_bar`, `counter`, `muted`, `lamp`, `on_placard_sec`, and `floors` (three: inputs, playback, outputs). Audra checks each theme with the same readability rules as its own: one that falls short still loads, with an **amber dot** on its tile, and its tooltip says where (for example "Hard to read: secondary text on a lit strip is 3.2:1 (needs 4.5:1)"). Reload says if a file or a colour in it couldn't be read.
 
 ![Two themes of your own: Fog, with an amber dot (hard to read in places), and Studio B](images/user-themes.png)
+
+**Themes other people made** are on GitHub, in [docs/themes](https://github.com/Vyeche/Audra/tree/main/docs/themes), each with a picture. The first is **Coffee**, a warm light theme by safoora8877. Save its `.json` file into your themes folder and press **Reload**.
 
 ### A theme for the day and one for the night
 

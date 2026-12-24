@@ -86,7 +86,7 @@ A few things still want the mouse: opening a list's menu (the Now Mixing card's 
 | Double-click a strip | Collapse or expand it |
 | Ctrl + click a collapse button | Collapse or expand that strip and every strip to its right |
 | Shift + drag | Fine adjustment |
-| Right-click a scroll mark | Store the row's position there |
+| Right-click a scroll mark | Clear it (click **+ Mark** to set it again) |
 | Scroll over a fader or knob | Move it (can be switched off) |
 
 ## Key Commands: F4 to F8 and the unit's DIM
